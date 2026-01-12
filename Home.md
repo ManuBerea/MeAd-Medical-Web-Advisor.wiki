@@ -4,7 +4,7 @@
 
 MeAd is a multimedia learning experience for high-school students. It explores medical conditions and their impact on the human body, plus population context across towns, countries, and continents.
 
-## Project scope (summary)
+## Project scope
 - Medical conditions explorer: symptoms, risk factors, images, and WikiDoc summaries.
 - Geography explorer: population totals, population density, cultural factors, and Wikipedia summaries.
 - Linked Open Data (RDF/SPARQL) integration: Wikidata, DBpedia
@@ -19,7 +19,7 @@ MeAd is a multimedia learning experience for high-school students. It explores m
 - OpenAPI specifications added for both services.
 - Scholarly documentation published and updated.
 
-## Deliverables (all referenced)
+## Deliverables[text](url)
 - Scholarly report:  
   https://github.com/ManuBerea/MeAd-Medical-Web-Advisor/blob/main/docs/scholarly-report.html
 

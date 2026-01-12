@@ -19,7 +19,7 @@ MeAd is a multimedia learning experience for high-school students. It explores m
 - OpenAPI specifications added for both services.
 - Scholarly documentation published and updated.
 
-## Deliverables[text](url)
+## Deliverables
 - Scholarly report:  
   https://github.com/ManuBerea/MeAd-Medical-Web-Advisor/blob/main/docs/scholarly-report.html
 
